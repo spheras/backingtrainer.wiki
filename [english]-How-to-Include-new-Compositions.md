@@ -80,7 +80,10 @@ The MusicXML file is the score file in the MusicXML format. For that you will ne
 ### MIDI File
 The MIDI file is an usual midi file with all the tracks to be played (the front track will not be played usually as it is off).  Regarding the front track of the midi file it is very important that it fits exactly with the score. All the notes of the front track played at the midi file need to exist at the score to render it properly.
 
-So, suply us the 2 files and the info schema at the issues page. We will try to add it to the github repository as soon as possible. But, remember, create the issue before to talk us your intention in order to check our avaibility and other issues.
+### MP3 File (optional)
+Yes, it is possible to add a MP3 file for those cases where the midi is too complex, or we need an high quality backing track. Contact us in the issues panel if you want to add a mp3 file instead a midi file.  Anyway, "Agua de Beber" is a good example of that.
+
+So, suply us the 2 files (xml and midi/mp3) and the info schema at the issues page. We will try to add it to the github repository as soon as possible. But, remember, create the issue before to talk us your intention in order to check our avaibility and other issues.
 
 Thanks!!
 
